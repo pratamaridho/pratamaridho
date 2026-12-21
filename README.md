@@ -10,21 +10,17 @@ Saya bekerja di irisan teknologi informasi, data, dan pelatihan. Lulusan Teknik 
 - Membangun proyek data dan aplikasi yang terdokumentasi rapi
  
 ## Proyek pilihan
- 
+
 | Proyek | Ringkasan |
 | --- | --- |
-| [analisis-sentimen](https://github.com/pratamaridho/analisis-sentimen) | Analisis sentimen ulasan, lengkap dengan evaluasi model |
-| [nama-repo-2](https://github.com/pratamaridho/nama-repo-2) | [satu kalimat: masalah yang diselesaikan dan hasilnya] |
-| [nama-repo-3](https://github.com/pratamaridho/nama-repo-3) | [satu kalimat: masalah yang diselesaikan dan hasilnya] |
- 
+| [Customer Segmentation (RFM + K-Means)](https://github.com/pratamaridho/costumer-segmentation) | Segmentasi 5.852 pelanggan ritel online menjadi 4 segmen beserta rekomendasi pemasaran. Best Capstone Project, Asah 2025 |
+| [analisis-sentimen](https://github.com/pratamaridho/analisis-sentimen) | Analisis sentimen ulasan aplikasi Tokopedia dengan IndoBERT, akurasi terbaik 97,20% |
+| [case1-gpu-telemetry](https://github.com/pratamaridho/case1-gpu-telemetry) | Prediksi kesehatan GPU data center dengan pipeline retraining otomatis |
+
 ## Tech stack
  
 Python · SQL · Flutter · Nextjs
-<!-- Sesuaikan: hanya cantumkan yang benar-benar kamu pakai dan siap dibahas saat wawancara. -->
  
 ## Hubungi saya
- 
-- LinkedIn: [tautan LinkedIn kamu]
-- Email: [alamat email kamu]
-- Portofolio: [tautan portofolio kamu]
- 
+
+- Email: pratamaridho5158@gmail.com
