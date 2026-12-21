@@ -21,6 +21,13 @@ Saya bekerja di irisan teknologi informasi, data, dan pelatihan: membangun siste
 | [case1-gpu-telemetry](https://github.com/pratamaridho/case1-gpu-telemetry) | Data engineering | Prediksi kesehatan GPU data center dengan pipeline retraining otomatis |
 | [personal-os-dashboard](https://github.com/pratamaridho/personal-os-dashboard) | Aplikasi web | Dashboard pengembangan diri dan produktivitas (Streamlit, FastAPI, Next.js): pelacak aktivitas, skill, bukti, skor produktivitas, dan lab latihan |
 
+## Bersama tim: sistem untuk klien
+
+Di luar pekerjaan utama, saya dan teman-teman mengerjakan sistem web untuk klien terdekat. Kodenya dikelola di organisasi tim, jadi tidak tampil di profil pribadi ini.
+
+- **Website dan sistem klub tenis.** Satu aplikasi web dengan empat peran (admin web, anggota, pengunjung, admin komunitas) agar setiap pengguna hanya melihat yang ia perlukan.
+- **Sistem slip gaji untuk perusahaan inspeksi.** Sistem HR untuk menerbitkan slip gaji karyawan.
+
 ## Cara saya mengerjakan proyek
 
 - **Hasil disertai konteks.** Angka akurasi selalu saya tulis bersama cara mengukurnya. Misalnya 97,20% pada analisis sentimen diukur terhadap label lexicon, bukan label manusia.
