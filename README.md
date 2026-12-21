@@ -1,13 +1,12 @@
 # Halo, saya Ridho 👋
  
-**ICT Manager di HR GenZ Academy** · Pengajar praktikum di Universitas Gunadarma · Associate Data Engineer (tersertifikasi)
+**ICT Manager di HR GenZ Academy** · Associate Data Engineer (tersertifikasi)
  
 Saya bekerja di irisan teknologi informasi, data, dan pelatihan. Lulusan Teknik Informatika, Universitas Gunadarma.
  
 ## Fokus saat ini
  
 - Memimpin IT serta Creative & Multimedia di HR GenZ Academy dan TechGen Academy
-- Mengajar praktikum Algoritma & Pemrograman, Sistem Basis Data, dan Teknik Kompilasi
 - Membangun proyek data dan aplikasi yang terdokumentasi rapi
  
 ## Proyek pilihan
@@ -20,7 +19,7 @@ Saya bekerja di irisan teknologi informasi, data, dan pelatihan. Lulusan Teknik 
  
 ## Tech stack
  
-Python · SQL · Flutter · C · COBOL
+Python · SQL · Flutter · Nextjs
 <!-- Sesuaikan: hanya cantumkan yang benar-benar kamu pakai dan siap dibahas saat wawancara. -->
  
 ## Hubungi saya
