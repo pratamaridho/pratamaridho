@@ -14,12 +14,13 @@ Saya bekerja di irisan teknologi informasi, data, dan pelatihan. Lulusan Teknik 
 | Proyek | Ringkasan |
 | --- | --- |
 | [Customer Segmentation (RFM + K-Means)](https://github.com/pratamaridho/costumer-segmentation) | Segmentasi 5.852 pelanggan ritel online menjadi 4 segmen beserta rekomendasi pemasaran. Best Capstone Project, Asah 2025 |
+| [Dermalens](https://github.com/pratamaridho/Dermalens) | Aplikasi Flutter yang mendeteksi lesi jerawat on-device dengan YOLOv8 (TFLite) dan menilai keparahan lewat GAGS. Proyek skripsi |
 | [analisis-sentimen](https://github.com/pratamaridho/analisis-sentimen) | Analisis sentimen ulasan aplikasi Tokopedia dengan IndoBERT, akurasi terbaik 97,20% |
 | [case1-gpu-telemetry](https://github.com/pratamaridho/case1-gpu-telemetry) | Prediksi kesehatan GPU data center dengan pipeline retraining otomatis |
 
 ## Tech stack
  
-Python · SQL · Flutter · Nextjs
+Python · SQL · Flutter · Nextjs · YOLOv8 · TensorFlow Lite
  
 ## Hubungi saya
 
