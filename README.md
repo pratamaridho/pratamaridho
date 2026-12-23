@@ -31,16 +31,16 @@ Di luar pekerjaan utama, saya dan teman-teman mengerjakan sistem web untuk klien
 ## Cara saya mengerjakan proyek
 
 - **Hasil disertai konteks.** Angka akurasi selalu saya tulis bersama cara mengukurnya. Misalnya 97,20% pada analisis sentimen diukur terhadap label lexicon, bukan label manusia.
-- **Keterbatasan ditulis terang-terangan.** Setiap README punya bagian "Keterbatasan" supaya pembaca tahu batas pemakaian hasilnya.
-- **Kredensial di luar kode.** Kunci dan password dibaca dari environment variable, dan tiap proyek menyertakan contoh konfigurasinya.
-- **Bisa dijalankan ulang.** Ada `requirements.txt` dan langkah menjalankan di tiap proyek.
+- **Keterbatasan ditulis terang-terangan.** Setiap proyek pilihan di atas punya bagian "Keterbatasan" di README supaya pembaca tahu batas pemakaian hasilnya.
+- **Kredensial di luar kode.** Kunci dan password dibaca dari environment variable atau secret, bukan ditulis di kode.
+- **Bisa dijalankan ulang.** Tiap proyek pilihan punya daftar dependensi dan langkah menjalankan.
 
 ## Tech stack
 
-**Bahasa:** Python · SQL · Dart · TypeScript
-**Data dan ML:** Pandas · scikit-learn · TensorFlow / TFLite · YOLOv8 · IndoBERT · MLflow
-**Aplikasi:** Flutter · Next.js · FastAPI · Streamlit
-**Data store dan operasi:** PostgreSQL · SQLite · GitHub Actions · Docker
+- **Bahasa:** Python · SQL · Dart · TypeScript
+- **Data dan ML:** Pandas · scikit-learn · TensorFlow / TFLite · YOLOv8 · IndoBERT · MLflow
+- **Aplikasi:** Flutter · Next.js · FastAPI · Streamlit
+- **Data store dan operasi:** PostgreSQL · SQLite · GitHub Actions · Docker
 
 ## Hubungi saya
 
